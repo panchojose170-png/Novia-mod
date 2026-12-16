@@ -16,7 +16,7 @@ jobs:
       - name: Descomprimir el mod
         run: |
           unzip -o "novia-mod (1).zip"
-          sed -i 's/ItemTags\.FLOWERS/ItemTags.SMALL_FLOWERS/g' novia-mod/src/main/java/com/example/novia/entity/GirlfriendEntity.java
+          sed -i 's/held\.is(ItemTags\.FLOWERS)/(held.is(Items.POPPY) || held.is(Items.DANDELION) || held.is(Items.BLUE_ORCHID) || held.is(Items.ALLIUM) || held.is(Items.AZURE_BLUET) || held.is(Items.RED_TULIP) || held.is(Items.ORANGE_TULIP) || held.is(Items.WHITE_TULIP) || held.is(Items.PINK_TULIP) || held.is(Items.OXEYE_DAISY) || held.is(Items.CORNFLOWER) || held.is(Items.LILY_OF_THE_VALLEY) || held.is(Items.SUNFLOWER) || held.is(Items.LILAC) || held.is(Items.ROSE_BUSH) || held.is(Items.PEONY))/g' novia-mod/src/main/java/com/example/novia/entity/GirlfriendEntity.java
 
       - name: Configurar Java 25
         uses: actions/setup-java@v4
